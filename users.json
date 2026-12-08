@@ -220,5 +220,38 @@
     "history": [],
     "lastCategory": "justarrived",
     "orders": []
+  },
+  {
+    "name": "chang",
+    "email": "changngu@gmail.com",
+    "password": "Changngu@123",
+    "cart": [
+      {
+        "id": 7,
+        "qty": 1
+      },
+      {
+        "id": 8,
+        "qty": 4
+      }
+    ],
+    "orders": [
+      {
+        "id": "HP261208001",
+        "date": "21:54:05 8/12/2026",
+        "items": [
+          {
+            "id": 1,
+            "qty": 1,
+            "price": 171000,
+            "title": "Việt Nam – Ẩn Mặc Thông Dung"
+          }
+        ],
+        "total": 171000,
+        "status": "Đang xử lý"
+      }
+    ],
+    "history": [],
+    "lastCategory": "new"
   }
 ]
